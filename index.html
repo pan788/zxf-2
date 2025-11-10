@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>阿文｜00后AI教育创业者 & IP全案操盘手</title>
+  <meta name="description" content="阿文｜AI教育创业者 & IP全案操盘手。内容创作、账号冷启动、直播与私域闭环、资源整合与创业生态。">
+  <style>
+    :root{
+      --bg:#0b0c10; --card:#11131a; --text:#e8ecf1; --muted:#a6b0bf; --brand:#6aa6ff; --brand2:#a879ff; --line:#222533;
+      --radius:18px; --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+    @media (prefers-color-scheme: light){
+      :root{ --bg:#f7f8fb; --card:#ffffff; --text:#0e1220; --muted:#5a6577; --brand:#2a66ff; --brand2:#7a41ff; --line:#e8ebf3; --shadow:0 10px 24px rgba(28,45,86,.08); }
+    }
+    [data-theme="light"]{ --bg:#f7f8fb; --card:#ffffff; --text:#0e1220; --muted:#5a6577; --brand:#2a66ff; --brand2:#7a41ff; --line:#e8ebf3; --shadow:0 10px 24px rgba(28,45,86,.08); }
+
+    *{box-sizing:border-box}
+    html,body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px 20px 80px}
+    .nav{
+      position:sticky;top:0;z-index:20;backdrop-filter:saturate(160%) blur(10px);
+      background:linear-gradient(180deg, rgba(10,12,16,.85), rgba(10,12,16,.6)); border-bottom:1px solid var(--line);
+    }
+    .nav.light{background:linear-gradient(180deg, rgba(247,248,251,.9), rgba(247,248,251,.75))}
+    .nav .inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:10px 20px}
+    .logo{font-weight:800;letter-spacing:.2px}
+    .spacer{flex:1}
+    .tabs{display:flex;gap:14px;flex-wrap:wrap}
+    .tab{padding:8px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px;opacity:.9}
+    .tab:hover{opacity:1;box-shadow:0 6px 16px rgba(0,0,0,.08)}
+    .btn{padding:9px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow);font-size:14px}
+    .toggle{cursor:pointer}
+
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;margin-top:26px}
+    @media (max-width:860px){ .hero{grid-template-columns:1fr;gap:18px} }
+
+    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .hero .left{padding:26px;position:relative;overflow:hidden}
+    .grad{position:absolute;inset:-20%;
+      background: radial-gradient(800px 300px at 20% -10%, rgba(106,166,255,.20), transparent 60%),
+                 radial-gradient(800px 300px at 110% 120%, rgba(168,121,255,.18), transparent 60%);
+      pointer-events:none;mix-blend:screen}
+    h1{margin:0 0 6px;font-size:32px;letter-spacing:.2px}
+    .subtitle{color:var(--muted);margin-bottom:16px}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+    .chip{font-size:12px;padding:6px 10px;border:1px dashed var(--line);border-radius:999px;color:var(--muted);background:linear-gradient(180deg,transparent,rgba(255,255,255,.02))}
+    .cta{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+    .cta .primary{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;border:none}
+
+    .photo, .photoTall{border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+    .photo{aspect-ratio:1/1}
+    .photoTall{aspect-ratio:3/4}
+    .photo img, .photoTall img{width:100%;height:100%;object-fit:cover;display:block}
+
+    .section{margin-top:34px}
+    .section h2{font-size:22px;margin:0 0 14px}
+    .grid{display:grid;gap:16px}
+    .grid.cols-2{grid-template-columns:repeat(2,1fr)}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+    @media (max-width:960px){ .grid.cols-3{grid-template-columns:1fr 1fr} }
+    @media (max-width:680px){ .grid.cols-2,.grid.cols-3{grid-template-columns:1fr} }
+
+    .list{margin:10px 0 0;padding-left:18px}
+    .list li{margin:6px 0}
+    .muted{color:var(--muted)}
+
+    .timeline{position:relative;padding-left:18px}
+    .timeline::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:2px;background:linear-gradient(var(--brand),var(--brand2))}
+    .year{position:relative;margin:18px 0;padding-left:16px}
+    .year::before{content:"";position:absolute;left:-12px;top:.55em;width:10px;height:10px;border-radius:50%;background:linear-gradient(var(--brand),var(--brand2));box-shadow:0 0 0 3px rgba(106,166,255,.2)}
+    .year h3{margin:0 0 4px}
+    .year ul{margin:6px 0 0;padding-left:18px}
+    .year li{margin:6px 0}
+
+    .masonry{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    @media (max-width:720px){ .masonry{grid-template-columns:1fr} }
+    figure{margin:0}
+    .shot{aspect-ratio:3/5;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000}
+    .shot img{width:100%;height:100%;object-fit:cover;display:block}
+    figcaption{font-size:13px;color:var(--muted);margin-top:8px;text-align:center}
+
+    details{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card)}
+    details+details{margin-top:10px}
+    summary{cursor:pointer;font-weight:600}
+
+    .footer{margin-top:40px;color:var(--muted);text-align:center;font-size:13px}
+    .anchor{scroll-margin-top:90px}
+
+    /* 性能优化：减少移动端的开销效果 */
+    @media (max-width:780px){
+      .nav{backdrop-filter:none;background:var(--card)}
+      .card{box-shadow:none}
+      .btn{box-shadow:none}
+      .grad{display:none}
+    }
+
+    /* 渲染优化：延迟渲染视口外内容，降低初始绘制成本 */
+    .wrap > .anchor, .hero, .section, .masonry, .grid{content-visibility:auto;contain-intrinsic-size:800px}
+    @media (max-width:780px){ .wrap > .anchor, .hero, .section, .masonry, .grid{contain-intrinsic-size:1200px} }
+
+    /* 使用 CSS 平滑滚动，减少 JS 参与 */
+    html{scroll-behavior:smooth}
+  </style>
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <nav class="nav" id="nav">
+    <div class="inner">
+      <div class="logo">Evan • Portfolio</div>
+      <div class="spacer"></div>
+      <div class="tabs">
+        <a class="tab" href="#about">关于我</a>
+        <a class="tab" href="#tags">个人标签</a>
+        <a class="tab" href="#abilities">核心能力</a>
+        <a class="tab" href="#results">关键成果</a>
+        <a class="tab" href="#cases">累计服务账号</a>
+        <a class="tab" href="#photos">我的照片</a>
+        <a class="tab" href="#accounts">社交账号</a>
+      </div>
+      <button class="btn toggle" id="themeBtn" aria-label="切换主题">🌗</button>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <!-- Hero -->
+    <section class="hero anchor" id="about">
+      <div class="left card">
+        <div class="grad" aria-hidden="true"></div>
+        <h1>00后AI教育创业者 & IP全案操盘手</h1>
+        <div class="subtitle">内容冷启动 × 直播与私域闭环 × 资源整合 × 创业生态搭建</div>
+        <div class="chips">
+          <span class="chip">西南大学 23 届 · 经管院年级长 · 校友会理事</span>
+          <span class="chip">自媒体创业讲师 · 万粉知识教育博主</span>
+          <span class="chip">风浪文化 CEO · 多有科技合伙人</span>
+          <span class="chip">职场达尔文 创始人（200+）</span>
+          <span class="chip">浪尖社区 联合创始人（3w+）</span>
+          <span class="chip">㵘村青年社区 村长（1500㎡线下）</span>
+          <span class="chip">大健康专家 · 畅销书特约编辑 · VTN 体型管理顾问</span>
+        </div>
+        <div class="cta">
+          <a class="btn primary" href="#results">查看阶段成果</a>
+          <a class="btn" href="#cases">服务过谁</a>
+        </div>
+      </div>
+      <aside class="photo card" aria-label="个人照片">
+        <img src="photo.jpg" alt="阿文个人照片1" loading="eager" decoding="async" fetchpriority="high" width="800" height="800" />
+      </aside>
+    </section>
+
+    <!-- Tags -->
+    <section class="section anchor" id="tags">
+      <h2>📊 个人标签</h2>
+      <div class="card" style="padding:18px">
+        <ul class="list">
+          <li>西南大学 23 届｜经管院年级长｜校友会理事</li>
+          <li>IP 全案操盘手｜自媒体创业讲师｜万粉知识教育博主</li>
+          <li>风浪文化 CEO｜多有科技合伙人</li>
+          <li>职场达尔文（200+ 用户）｜浪尖社区（3w+ 用户）｜㵘村青年社区（1500㎡ 线下场地）</li>
+          <li>大健康专家｜畅销书特约编辑｜VTN 体型管理顾问</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Abilities -->
+    <section class="section anchor" id="abilities">
+      <h2>🎯 核心能力分布</h2>
+      <div class="grid cols-3">
+        <div class="card" style="padding:18px">
+          <h3>内容创作</h3>
+          <ul class="list">
+            <li>多条千万级播放视频，单条最高涨粉 5w</li>
+            <li>熟悉多个赛道内容打法与账号冷启动</li>
+          </ul>
+        </div>
+        <div class="card" style="padding:18px">
+          <h3>IP 账号全链路商业操盘</h3>
+          <ul class="list">
+            <li>累计服务 20+ IP 账号，粉丝体量超 5000w</li>
+            <li>熟悉「短视频 → 直播 → 私域 → 产品」闭环</li>
+          </ul>
+        </div>
+        <div class="card" style="padding:18px">
+          <h3>资源整合与创业生态</h3>
+          <ul class="list">
+            <li>多家公司合伙人，整合多方资源</li>
+            <li>跨行业链接：大学生 / AI 科技 / 电商 创业者</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section class="section anchor" id="results">
+      <h2>📅 关键成果</h2>
+      <div class="card" style="padding:18px">
+        <div class="timeline">
+          <div class="year">
+            <h3>2023 年</h3>
+            <ul>
+              <li>从 0–1 运营大健康账号「小生饭饭」，视频号单月涨粉 10w，月 GMV 200w，年 GMV 1500w</li>
+            </ul>
+          </div>
+          <div class="year">
+            <h3>2024 年</h3>
+            <ul>
+              <li>运营 500w 美食博主「潇洒小姐の美食」，完成短视频 → 直播带货转型，单场最高 GMV 300w</li>
+              <li>与青岛出版社合作，协助「小生饭饭」出版畅销书《从吃开始瘦》（特邀编辑）</li>
+            </ul>
+          </div>
+          <div class="year">
+            <h3>2025 年</h3>
+            <ul>
+              <li>「小生饭饭」视频号单条 2000w 播放、涨粉 5w，多家官媒转发</li>
+              <li>与「张锡峰」「Genji是真想教会你」联合打造《西风AI零基础训练营》</li>
+              <li>启动个人账号「阿文的大学笔记」，2 天涨粉 1000，单月涨粉 1w</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cases -->
+    <section class="section anchor" id="cases">
+      <h2>📚 累计服务账号（部分）</h2>
+      <div class="card" style="padding:18px">
+        <p class="muted">覆盖食品健康、教育、健身、音乐、电商等多赛道（账号 20+，粉丝体量 5000w+）：</p>
+        <ul class="list">
+          <li>小生饭饭、潇洒小姐の美食、张锡峰、米坦、老鬼邬立强、麻辣德子、京夫人、杨龙健身、音乐人张邵飞（浚哲）、蜜蜂 Louis、小虎养家、小鹿咚咚等</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Photos -->
+    <section class="section anchor" id="photos">
+      <h2>📷 我的照片</h2>
+      <div class="masonry">
+        <figure class="card" style="padding:14px">
+          <div class="photoTall"><img src="photo.jpg" alt="阿文个人照片1" loading="lazy" decoding="async" width="900" height="1200"></div>
+          <figcaption>工作与授课现场</figcaption>
+        </figure>
+        <figure class="card" style="padding:14px">
+          <div class="photoTall"><img src="photo2.jpg" alt="阿文个人照片2" loading="lazy" decoding="async" width="900" height="1200"></div>
+          <figcaption>生活与演讲瞬间</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Accounts -->
+    <section class="section anchor" id="accounts">
+      <h2>📱 社交账号主页</h2>
+      <div class="grid cols-2">
+        <figure class="card" style="padding:14px">
+          <div class="shot"><img src="account1.jpg" alt="抖音账号主页截图" loading="lazy" decoding="async" width="900" height="1500"></div>
+          <figcaption>抖音账号主页（示意截图）</figcaption>
+        </figure>
+        <div class="card" style="padding:18px;display:flex;flex-direction:column;justify-content:center">
+          <h3 style="margin:0 0 8px">想进一步了解？</h3>
+          <p class="muted" style="margin:0 0 10px">可在抖音主页查看更多案例与复盘。若需合作与咨询，可在抖音私信或通过站内留言联系。</p>
+          <div class="cta" style="margin-top:8px">
+            <a class="btn primary" href="#abilities">我的能力</a>
+            <a class="btn" href="#results">阶段成绩</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      © <span id="year"></span> 风浪文化 · 阿文｜欢迎商务合作
+    </footer>
+  </main>
+
+  <script>
+    // 年份
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // 主题切换 & 持久化
+    const root = document.documentElement;
+    const saved = localStorage.getItem('theme');
+    if(saved) root.setAttribute('data-theme', saved);
+    const themeBtn = document.getElementById('themeBtn');
+    themeBtn.addEventListener('click', () => {
+      const cur = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      root.setAttribute('data-theme', cur);
+      localStorage.setItem('theme', cur);
+      document.getElementById('nav').classList.toggle('light', cur==='light');
+    });
+    document.getElementById('nav').classList.toggle('light', (saved||'dark')==='light');
+
+    // 平滑滚动交由 CSS 处理，减少 JS 监听与主线程开销
+  </script>
+</body>
+</html>
